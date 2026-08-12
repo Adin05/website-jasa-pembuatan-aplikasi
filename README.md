@@ -1,6 +1,10 @@
-# RuangWeb — Jasa Pembuatan Website
+# WebManis — Jasa Pembuatan Website
 
 Landing page statis untuk menawarkan jasa pembuatan website menggunakan WordPress atau HTML, CSS, dan Vanilla JavaScript.
+
+## Filosofi WebManis
+
+**WebManis adalah web buatan orang Ciamis.** Kami percaya website tidak harus rumit untuk terasa berkesan. Dengan sentuhan yang sederhana, dekat, dan dikerjakan dengan sepenuh hati, setiap website dibuat untuk membantu personal brand, karya, bisnis, dan acara tampil lebih percaya diri di dunia digital.
 
 ## Paket Harga
 
@@ -47,4 +51,4 @@ Untuk kebutuhan khusus, fitur tambahan, atau konsep website yang lebih personal.
 
 Buka `index.html` langsung di browser. Tidak ada dependency atau proses build yang diperlukan.
 
-> Ganti nomor WhatsApp placeholder `6281234567890` di `index.html` dan `script.js` dengan nomor bisnis yang sebenarnya.
+> Nomor WhatsApp yang digunakan saat ini adalah `6281296054117`. Ganti nomor tersebut di `index.html` dan `script.js` jika ingin menggunakan nomor bisnis lain.

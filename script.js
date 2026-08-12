@@ -1,4 +1,4 @@
 const menuButton=document.querySelector('.menu-toggle');const nav=document.querySelector('.nav-links');
 menuButton.addEventListener('click',()=>{nav.classList.toggle('mobile-open');menuButton.textContent=nav.classList.contains('mobile-open')?'×':'☰'});
 document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('mobile-open');menuButton.textContent='☰'}));
-document.querySelectorAll('[data-package]').forEach(button=>button.addEventListener('click',()=>{const message=`Halo RuangWeb, saya tertarik dengan paket ${button.dataset.package}. Bisa konsultasi lebih lanjut?`;button.href=`https://wa.me/6281234567890?text=${encodeURIComponent(message)}`}));
+document.querySelectorAll('[data-package]').forEach(button=>button.addEventListener('click',()=>{const message=`Halo WebManis, saya tertarik dengan paket ${button.dataset.package}. Bisa konsultasi lebih lanjut?`;button.href=`https://wa.me/6281296054117?text=${encodeURIComponent(message)}`}));
